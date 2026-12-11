@@ -1,0 +1,85 @@
+{"id": "ar01", "question": "كم يوماً مدة الإجازة السنوية للموظف في شركة نخلة؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["21", "واحد وعشرون"]}
+{"id": "ar02", "question": "كم تصبح الاجازه السنويه بعد خمس سنوات في الشركه؟", "type": "ar-variant", "doc": "nakhla_hr_policy_ar.md", "answers": ["ثلاثين"]}
+{"id": "ar03", "question": "كم يوماً يمكن ترحيلها من رصيد الإجازة إلى السنة التالية؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["عشرة أيام"]}
+{"id": "ar04", "question": "ما مدة فترة التجربة؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["90", "تسعون"]}
+{"id": "ar05", "question": "كم يوما في الاسبوع يسمح بالعمل عن بعد؟", "type": "ar-variant", "doc": "nakhla_hr_policy_ar.md", "answers": ["يومين"]}
+{"id": "ar06", "question": "هل يسمح بالعمل عن بعد اثناء فترة التجربة؟", "type": "ar-variant", "doc": "nakhla_hr_policy_ar.md", "answers": ["لا يُسمح بالعمل عن بُعد خلال فترة التجربة"]}
+{"id": "ar07", "question": "ما قيمة ميزانية التدريب السنوية لكل موظف؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["6000", "ستة آلاف"]}
+{"id": "ar08", "question": "متى يلزم تقديم تقرير طبي للإجازة المرضية؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["يومين متتاليين"]}
+{"id": "ar09", "question": "كم مدة إجازة الأبوة؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["خمسة أيام"]}
+{"id": "ar10", "question": "ما فترة الإشعار المطلوبة عند الاستقالة؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["ثلاثين يومًا"]}
+{"id": "ar11", "question": "خلال كم ساعة يجب الإبلاغ عن فقدان جهاز العمل؟", "type": "ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["أربع وعشرين ساعة"]}
+{"id": "ar12", "question": "كم بدل الانتداب اليومي داخل المملكة حسب سياسة 2025؟", "type": "ar-distractor", "doc": "nakhla_travel_policy_2025_ar.md", "answers": ["450"]}
+{"id": "ar13", "question": "كم كان بدل الانتداب اليومي داخل المملكة في سياسة 2024؟", "type": "ar-distractor", "doc": "nakhla_travel_policy_2024_ar.md", "answers": ["350"]}
+{"id": "ar14", "question": "ما الحد الأقصى لتكلفة الفندق في الليلة داخل المملكة في إصدار ٢٠٢٥؟", "type": "ar-distractor", "doc": "nakhla_travel_policy_2025_ar.md", "answers": ["ثمانمائة"]}
+{"id": "ar15", "question": "خلال كم يوما تقدم مطالبات المصروفات حسب سياسة 2025؟", "type": "ar-distractor", "doc": "nakhla_travel_policy_2025_ar.md", "answers": ["أربعة عشر"]}
+{"id": "ar16", "question": "ما هي مواعيد عمل مكتبة الواحة؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["العاشرة صباحًا حتى الساعة الثامنة"]}
+{"id": "ar17", "question": "كم كتابا يمكن استعارته في المرة الواحدة؟", "type": "ar-variant", "doc": "waha_library_rules_ar.md", "answers": ["خمسة كتب"]}
+{"id": "ar18", "question": "كم مرة يمكن تجديد الاستعارة؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["مرتين"]}
+{"id": "ar19", "question": "ما غرامة التأخير عن كل يوم؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["جنيهان"]}
+{"id": "ar20", "question": "متى يوقف حق الاستعارة؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["خمسين جنيهًا"]}
+{"id": "ar21", "question": "هل يمكن استعارة الموسوعات؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["لا تُعار المراجع والموسوعات"]}
+{"id": "ar22", "question": "كم سعر طباعة الصفحه الابيض والاسود؟", "type": "ar-variant", "doc": "waha_library_rules_ar.md", "answers": ["جنيه واحد"]}
+{"id": "ar23", "question": "ما الذي يحتاجه الطفل دون الثانية عشرة للحصول على العضوية؟", "type": "ar", "doc": "waha_library_rules_ar.md", "answers": ["موافقة ولي الأمر"]}
+{"id": "ar24", "question": "ما مصدر الطاقة الذي يحرك دورة الماء؟", "type": "ar", "doc": "science_grade4_ar.md", "answers": ["الشمس هي مصدر الطاقة", "الشمسُ هي مصدرُ الطاقةِ"]}
+{"id": "ar25", "question": "ماذا يحدث لبخار الماء عندما يبرد في طبقات الجو العليا؟", "type": "ar-variant", "doc": "science_grade4_ar.md", "answers": ["قطرات ماء صغيرة", "السحب"]}
+{"id": "ar26", "question": "ما أشكال الهطول؟", "type": "ar", "doc": "science_grade4_ar.md", "answers": ["مطر"]}
+{"id": "ar27", "question": "ما نسبة الماء المالح على الأرض؟", "type": "ar", "doc": "science_grade4_ar.md", "answers": ["سبعة وتسعين"]}
+{"id": "ar28", "question": "كيف تتكون المياه الجوفية؟", "type": "ar", "doc": "science_grade4_ar.md", "answers": ["يتسرب جزء منه داخل التربة"]}
+{"id": "ar29", "question": "كم ساعة معتمدة يحتاجها الطالب للتخرج؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["136"]}
+{"id": "ar30", "question": "ما نسبه الحضور المطلوبه في كل مقرر؟", "type": "ar-variant", "doc": "university_regs_ar.md", "answers": ["75"]}
+{"id": "ar31", "question": "هل يختار طلاب الفرقة الاولي مقررات اختيارية؟", "type": "ar-variant", "doc": "university_regs_ar.md", "answers": ["لا يحق لهم اختيار مقررات اختيارية"]}
+{"id": "ar32", "question": "ما الحد الأقصى للتسجيل في الفصل الصيفي؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["تسع ساعات"]}
+{"id": "ar33", "question": "متى يفصل الطالب من الكلية؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["أربعة إنذارات"]}
+{"id": "ar34", "question": "ما المعدل المطلوب لمرتبة الشرف؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["3.5"]}
+{"id": "ar35", "question": "كيف توزع درجات المقرر بين أعمال الفصل والامتحان النهائي؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["أربعون في المئة"]}
+{"id": "ar36", "question": "كم ساعة يمكن ان يسجل الطالب الذي يزيد معدله على 3.5؟", "type": "ar-variant", "doc": "university_regs_ar.md", "answers": ["إحدى وعشرين"]}
+{"id": "ar37", "question": "ما أعلى تقدير يُحتسب عند إعادة مقرر رسب فيه الطالب؟", "type": "ar", "doc": "university_regs_ar.md", "answers": ["ب+", "B+"]}
+{"id": "ar38", "question": "مَا مُدَّةُ الاسْتِعَارَةِ؟", "type": "ar-variant", "doc": "waha_library_rules_ar.md", "answers": ["14", "أربعة عشر"]}
+{"id": "en01", "question": "How long should I hold the reset button to restore factory settings?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["10 seconds"]}
+{"id": "en02", "question": "What does a solid amber light mean on the router?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["cannot reach the internet"]}
+{"id": "en03", "question": "What is the router's admin page address?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["192.168.8.1"]}
+{"id": "en04", "question": "How long is the Orbit X2 warranty?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["24-month", "24 month"]}
+{"id": "en05", "question": "When does the router check for firmware updates?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["3 AM"]}
+{"id": "en06", "question": "How many parental control profiles can I create?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["8 profiles", "up to 8"]}
+{"id": "en07", "question": "After how many hours can the guest network turn itself off?", "type": "en", "doc": "orbit_router_manual_en.md", "answers": ["1, 4 or 24 hours"]}
+{"id": "en08", "question": "What is the clinic's opening time on Saturday?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["10 AM"]}
+{"id": "en09", "question": "How much is a specialist consultation?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["400 EGP"]}
+{"id": "en10", "question": "How far in advance should I cancel an appointment?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["24 hours"]}
+{"id": "en11", "question": "Is a follow-up visit free?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["within 14 days"]}
+{"id": "en12", "question": "When are test results published in the app?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["three working days"]}
+{"id": "en13", "question": "Which days are vaccination appointments available?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["Monday and Wednesday"]}
+{"id": "en14", "question": "How early should new patients arrive?", "type": "en", "doc": "sahel_clinic_guide_en.md", "answers": ["15 minutes"]}
+{"id": "en15", "question": "How long does the solar battery run essential loads during a power cut?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["8 hours"]}
+{"id": "en16", "question": "What is the warranty on the solar panels?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["25-year"]}
+{"id": "en17", "question": "How many batteries can the inverter support?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["three batteries", "15 kWh"]}
+{"id": "en18", "question": "How often should I clean the panels in dusty areas?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["two to four weeks"]}
+{"id": "en19", "question": "How much roof area does the installation need?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["22 square metres"]}
+{"id": "en20", "question": "how much energy does the kit make on a sunny day", "type": "en-variant", "doc": "shams_solar_kit_faq_en.md", "answers": ["18 to 20 kWh"]}
+{"id": "en21", "question": "Can I use a pressure washer to clean the solar panels?", "type": "en", "doc": "shams_solar_kit_faq_en.md", "answers": ["Do not use detergents or high-pressure washers"]}
+{"id": "en22", "question": "Are video consultations OK for a baby?", "type": "en-variant", "doc": "sahel_clinic_guide_en.md", "answers": ["not suitable for children under two"]}
+{"id": "x01", "question": "How many days of annual leave does a Nakhla employee get?", "type": "cross-en-ar", "doc": "nakhla_hr_policy_ar.md", "answers": ["21"]}
+{"id": "x02", "question": "What is the daily travel allowance inside the Kingdom in the 2025 policy?", "type": "cross-en-ar", "doc": "nakhla_travel_policy_2025_ar.md", "answers": ["450"]}
+{"id": "x03", "question": "How many credit hours are needed to graduate?", "type": "cross-en-ar", "doc": "university_regs_ar.md", "answers": ["136"]}
+{"id": "x04", "question": "How many days can a library book be borrowed for?", "type": "cross-en-ar", "doc": "waha_library_rules_ar.md", "answers": ["14"]}
+{"id": "x05", "question": "What minimum attendance percentage is required in each course?", "type": "cross-en-ar", "doc": "university_regs_ar.md", "answers": ["75"]}
+{"id": "x06", "question": "كم تكلفة الاستشارة عبر الفيديو في عيادة الساحل؟", "type": "cross-ar-en", "doc": "sahel_clinic_guide_en.md", "answers": ["200"]}
+{"id": "x07", "question": "ما هو عنوان صفحة الإدارة للراوتر؟", "type": "cross-ar-en", "doc": "orbit_router_manual_en.md", "answers": ["192.168.8.1"]}
+{"id": "x08", "question": "كم سنة ضمان الألواح الشمسية؟", "type": "cross-ar-en", "doc": "shams_solar_kit_faq_en.md", "answers": ["25"]}
+{"id": "n01", "question": "What is the warranty on the Orbit X3 router?", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n02", "question": "What is the capital of France?", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n03", "question": "How much does a dental cleaning cost at the clinic?", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n04", "question": "Does the solar kit include a wind turbine?", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n05", "question": "ما بدل الانتداب في سياسة 2023؟", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n06", "question": "كم راتب مهندس البرمجيات في شركة نخلة؟", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n07", "question": "هل تقدم المكتبة دورات لتعليم اللغة الإنجليزية؟", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n08", "question": "ما رسوم التسجيل في جامعة الوادي الأخضر؟", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n09", "question": "ما هي عاصمة المغرب؟", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "n10", "question": "How many vacation days do clinic nurses get?", "type": "unanswerable", "doc": null, "answers": []}
+{"id": "t01", "question": "كم مده الاجازه المرضيه المدفوعه بالكامل؟", "type": "typo", "doc": "nakhla_hr_policy_ar.md", "answers": ["ثلاثين يومًا في السنة"]}
+{"id": "t02", "question": "how long is the waranty on the solar battery?", "type": "typo", "doc": "shams_solar_kit_faq_en.md", "answers": ["10-year warranty"]}
+{"id": "t03", "question": "what does it mean when the router light is blinking blue", "type": "typo", "doc": "orbit_router_manual_en.md", "answers": ["ready to pair"]}
+{"id": "t04", "question": "متي تغلق المكتبه في الاسبوع؟", "type": "typo", "doc": "waha_library_rules_ar.md", "answers": ["يوم الجمعة"]}
+{"id": "t05", "question": "ما شروط استرداد نصف قيمة الدورات التدريبية؟", "type": "typo", "doc": "nakhla_hr_policy_ar.md", "answers": ["إعادة نصف قيمتها"]}
+{"id": "t06", "question": "how do i reset the routr to factory setings", "type": "typo", "doc": "orbit_router_manual_en.md", "answers": ["10 seconds"]}
+{"id": "t07", "question": "كم غرامه فقدان الكتاب", "type": "typo", "doc": "waha_library_rules_ar.md", "answers": ["عشرون جنيهًا"]}

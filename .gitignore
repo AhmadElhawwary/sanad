@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.db
+*.db-journal
+e2e/node_modules/
+*.log
+.pytest_cache/

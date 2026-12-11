@@ -1,0 +1,55 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install -r requirements-dev.txt
+
+      - name: Unit, API and quality-gate tests
+        run: pytest -q tests
+
+      - name: Evaluation (writes eval/RESULTS.md)
+        run: python eval/run_eval.py
+
+      - name: Start the app
+        run: |
+          SANAD_DB=/tmp/e2e.db nohup uvicorn sanad.api:create_app --factory --port 8000 > server.log 2>&1 &
+          for i in $(seq 30); do curl -sf localhost:8000/healthz && break; sleep 1; done
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: End-to-end test of the page (jsdom)
+        working-directory: e2e
+        run: npm install && BASE_URL=http://127.0.0.1:8000 node ui_flow.mjs
+
+      - name: End-to-end test in Chromium
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          BASE_URL=http://127.0.0.1:8000 pytest -q e2e/test_browser.py
+
+      - name: Server log
+        if: always()
+        run: tail -n 100 server.log || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: eval-results, path: eval/RESULTS.md }
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t sanad .
+      - run: |
+          docker run -d -p 8000:8000 --name sanad sanad
+          for i in $(seq 30); do curl -sf localhost:8000/api/info && break; sleep 1; done
+          curl -sf -X POST localhost:8000/api/ask -H 'Content-Type: application/json' \
+            -d '{"question":"How long should I hold the reset button?"}' | grep -q "10 seconds"

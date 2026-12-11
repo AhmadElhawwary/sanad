@@ -1,0 +1,479 @@
+{
+  "questions": 85,
+  "dev": 51,
+  "test": 34,
+  "threshold": 0.35,
+  "threshold_curve_dev": [
+    [
+      0.2,
+      80.4,
+      4.3,
+      40.0
+    ],
+    [
+      0.25,
+      82.4,
+      8.7,
+      60.0
+    ],
+    [
+      0.3,
+      84.3,
+      8.7,
+      80.0
+    ],
+    [
+      0.35,
+      86.3,
+      8.7,
+      100.0
+    ],
+    [
+      0.4,
+      84.3,
+      13.0,
+      100.0
+    ],
+    [
+      0.45,
+      82.4,
+      17.4,
+      100.0
+    ],
+    [
+      0.5,
+      80.4,
+      19.6,
+      100.0
+    ],
+    [
+      0.55,
+      80.4,
+      19.6,
+      100.0
+    ],
+    [
+      0.6,
+      76.5,
+      23.9,
+      100.0
+    ],
+    [
+      0.65,
+      70.6,
+      30.4,
+      100.0
+    ],
+    [
+      0.7,
+      56.9,
+      45.7,
+      100.0
+    ],
+    [
+      0.75,
+      47.1,
+      56.5,
+      100.0
+    ],
+    [
+      0.8,
+      39.2,
+      65.2,
+      100.0
+    ]
+  ],
+  "mode": "practice",
+  "ladder": [
+    {
+      "config": "1. Baseline: BM25 on raw words, fixed 800-char chunks",
+      "all": {
+        "n": 85,
+        "hit@1": 66.7,
+        "hit@5": 86.7,
+        "mrr@5": 0.746,
+        "answer_accuracy": 65.3,
+        "citation_support": 67.1,
+        "false_refusals": 2.7,
+        "correct_refusals": 0.0,
+        "overall": 57.6,
+        "wrong_answers": 40.0,
+        "p50_ms": 1.9
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 65.5,
+        "hit@5": 86.2,
+        "mrr@5": 0.731,
+        "answer_accuracy": 65.5,
+        "citation_support": 67.9,
+        "false_refusals": 3.4,
+        "correct_refusals": 0.0,
+        "overall": 55.9,
+        "wrong_answers": 41.2,
+        "p50_ms": 1.9
+      }
+    },
+    {
+      "config": "2. + Arabic normalization (hamza/alef/ya/ta marbuta, diacritics, digits)",
+      "all": {
+        "n": 85,
+        "hit@1": 73.3,
+        "hit@5": 89.3,
+        "mrr@5": 0.798,
+        "answer_accuracy": 68.0,
+        "citation_support": 68.9,
+        "false_refusals": 1.3,
+        "correct_refusals": 0.0,
+        "overall": 60.0,
+        "wrong_answers": 38.8,
+        "p50_ms": 2.5
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 72.4,
+        "hit@5": 89.7,
+        "mrr@5": 0.793,
+        "answer_accuracy": 69.0,
+        "citation_support": 69.0,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 58.8,
+        "wrong_answers": 41.2,
+        "p50_ms": 2.5
+      }
+    },
+    {
+      "config": "3. + light stemming (ال، و، ب، ل and attached pronouns)",
+      "all": {
+        "n": 85,
+        "hit@1": 76.0,
+        "hit@5": 89.3,
+        "mrr@5": 0.816,
+        "answer_accuracy": 73.3,
+        "citation_support": 73.3,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 64.7,
+        "wrong_answers": 35.3,
+        "p50_ms": 3.5
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 72.4,
+        "hit@5": 89.7,
+        "mrr@5": 0.799,
+        "answer_accuracy": 72.4,
+        "citation_support": 72.4,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 61.8,
+        "wrong_answers": 38.2,
+        "p50_ms": 3.7
+      }
+    },
+    {
+      "config": "4. + section/sentence chunks with title and heading",
+      "all": {
+        "n": 85,
+        "hit@1": 84.0,
+        "hit@5": 88.0,
+        "mrr@5": 0.858,
+        "answer_accuracy": 85.3,
+        "citation_support": 85.3,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 75.3,
+        "wrong_answers": 24.7,
+        "p50_ms": 1.3
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 86.2,
+        "hit@5": 86.2,
+        "mrr@5": 0.862,
+        "answer_accuracy": 86.2,
+        "citation_support": 86.2,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 73.5,
+        "wrong_answers": 26.5,
+        "p50_ms": 1.2
+      }
+    },
+    {
+      "config": "5. + character n-gram vectors (hybrid, RRF) and typo correction",
+      "all": {
+        "n": 85,
+        "hit@1": 84.0,
+        "hit@5": 89.3,
+        "mrr@5": 0.867,
+        "answer_accuracy": 86.7,
+        "citation_support": 86.7,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 76.5,
+        "wrong_answers": 23.5,
+        "p50_ms": 1.6
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 86.2,
+        "hit@5": 89.7,
+        "mrr@5": 0.879,
+        "answer_accuracy": 89.7,
+        "citation_support": 89.7,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 76.5,
+        "wrong_answers": 23.5,
+        "p50_ms": 1.5
+      }
+    },
+    {
+      "config": "6. + coverage and number-match reranker",
+      "all": {
+        "n": 85,
+        "hit@1": 85.3,
+        "hit@5": 89.3,
+        "mrr@5": 0.873,
+        "answer_accuracy": 86.7,
+        "citation_support": 86.7,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 76.5,
+        "wrong_answers": 23.5,
+        "p50_ms": 3.0
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 89.7,
+        "hit@5": 89.7,
+        "mrr@5": 0.897,
+        "answer_accuracy": 89.7,
+        "citation_support": 89.7,
+        "false_refusals": 0.0,
+        "correct_refusals": 0.0,
+        "overall": 76.5,
+        "wrong_answers": 23.5,
+        "p50_ms": 3.0
+      }
+    },
+    {
+      "config": "7. + refusal when unsupported (full system)",
+      "all": {
+        "n": 85,
+        "hit@1": 85.3,
+        "hit@5": 89.3,
+        "mrr@5": 0.873,
+        "answer_accuracy": 86.7,
+        "citation_support": 95.6,
+        "false_refusals": 9.3,
+        "correct_refusals": 90.0,
+        "overall": 87.1,
+        "wrong_answers": 4.7,
+        "p50_ms": 3.3
+      },
+      "test": {
+        "n": 34,
+        "hit@1": 89.7,
+        "hit@5": 89.7,
+        "mrr@5": 0.897,
+        "answer_accuracy": 89.7,
+        "citation_support": 100.0,
+        "false_refusals": 10.3,
+        "correct_refusals": 80.0,
+        "overall": 88.2,
+        "wrong_answers": 2.9,
+        "p50_ms": 3.1
+      }
+    }
+  ],
+  "by_type": {
+    "Arabic": {
+      "n": 24,
+      "hit@1": 91.7,
+      "hit@5": 100.0,
+      "mrr@5": 0.958,
+      "answer_accuracy": 95.8,
+      "citation_support": 95.8,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 95.8,
+      "wrong_answers": 4.2,
+      "p50_ms": 3.1
+    },
+    "Arabic, spelling variants": {
+      "n": 10,
+      "hit@1": 90.0,
+      "hit@5": 100.0,
+      "mrr@5": 0.95,
+      "answer_accuracy": 100.0,
+      "citation_support": 100.0,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 100.0,
+      "wrong_answers": 0.0,
+      "p50_ms": 4.6
+    },
+    "Arabic, two policy versions": {
+      "n": 4,
+      "hit@1": 100.0,
+      "hit@5": 100.0,
+      "mrr@5": 1.0,
+      "answer_accuracy": 100.0,
+      "citation_support": 100.0,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 100.0,
+      "wrong_answers": 0.0,
+      "p50_ms": 3.8
+    },
+    "Cross-language (AR question, EN doc)": {
+      "n": 3,
+      "hit@1": 0.0,
+      "hit@5": 0.0,
+      "mrr@5": 0.0,
+      "answer_accuracy": 0.0,
+      "citation_support": null,
+      "false_refusals": 100.0,
+      "correct_refusals": null,
+      "overall": 0.0,
+      "wrong_answers": 0.0,
+      "p50_ms": 21.4
+    },
+    "Cross-language (EN question, AR doc)": {
+      "n": 5,
+      "hit@1": 0.0,
+      "hit@5": 0.0,
+      "mrr@5": 0.0,
+      "answer_accuracy": 0.0,
+      "citation_support": 0.0,
+      "false_refusals": 80.0,
+      "correct_refusals": null,
+      "overall": 0.0,
+      "wrong_answers": 20.0,
+      "p50_ms": 12.1
+    },
+    "English": {
+      "n": 20,
+      "hit@1": 100.0,
+      "hit@5": 100.0,
+      "mrr@5": 1.0,
+      "answer_accuracy": 100.0,
+      "citation_support": 100.0,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 100.0,
+      "wrong_answers": 0.0,
+      "p50_ms": 2.0
+    },
+    "English, informal wording": {
+      "n": 2,
+      "hit@1": 100.0,
+      "hit@5": 100.0,
+      "mrr@5": 1.0,
+      "answer_accuracy": 50.0,
+      "citation_support": 50.0,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 50.0,
+      "wrong_answers": 50.0,
+      "p50_ms": 6.5
+    },
+    "Not in the documents": {
+      "n": 10,
+      "hit@1": null,
+      "hit@5": null,
+      "mrr@5": null,
+      "answer_accuracy": null,
+      "citation_support": null,
+      "false_refusals": null,
+      "correct_refusals": 90.0,
+      "overall": 90.0,
+      "wrong_answers": 10.0,
+      "p50_ms": 6.4
+    },
+    "Typos and other word forms": {
+      "n": 7,
+      "hit@1": 100.0,
+      "hit@5": 100.0,
+      "mrr@5": 1.0,
+      "answer_accuracy": 100.0,
+      "citation_support": 100.0,
+      "false_refusals": 0.0,
+      "correct_refusals": null,
+      "overall": 100.0,
+      "wrong_answers": 0.0,
+      "p50_ms": 3.9
+    }
+  },
+  "failures": [
+    {
+      "id": "ar26",
+      "type": "ar",
+      "refused": false,
+      "answer": "اذكُرْ ثلاثةَ أشكالٍ للهُطول."
+    },
+    {
+      "id": "en22",
+      "type": "en-variant",
+      "refused": false,
+      "answer": "Video consultations are available for follow-ups and simple conditions."
+    },
+    {
+      "id": "x01",
+      "type": "cross-en-ar",
+      "refused": true,
+      "answer": "I couldn't find an answer to this in the available documents."
+    },
+    {
+      "id": "x02",
+      "type": "cross-en-ar",
+      "refused": true,
+      "answer": "I couldn't find an answer to this in the available documents."
+    },
+    {
+      "id": "x03",
+      "type": "cross-en-ar",
+      "refused": true,
+      "answer": "I couldn't find an answer to this in the available documents."
+    },
+    {
+      "id": "x04",
+      "type": "cross-en-ar",
+      "refused": false,
+      "answer": "Patients who miss an appointment without notice three times in one year can only book same-day appointments for the following six months."
+    },
+    {
+      "id": "x05",
+      "type": "cross-en-ar",
+      "refused": true,
+      "answer": "I couldn't find an answer to this in the available documents."
+    },
+    {
+      "id": "x06",
+      "type": "cross-ar-en",
+      "refused": true,
+      "answer": "لم أجد إجابة لهذا السؤال في المستندات المتاحة."
+    },
+    {
+      "id": "x07",
+      "type": "cross-ar-en",
+      "refused": true,
+      "answer": "لم أجد إجابة لهذا السؤال في المستندات المتاحة."
+    },
+    {
+      "id": "x08",
+      "type": "cross-ar-en",
+      "refused": true,
+      "answer": "لم أجد إجابة لهذا السؤال في المستندات المتاحة."
+    },
+    {
+      "id": "n08",
+      "type": "unanswerable",
+      "refused": false,
+      "answer": "الحد الأقصى للتسجيل في الفصل الصيفي تسع ساعات معتمدة."
+    }
+  ]
+}

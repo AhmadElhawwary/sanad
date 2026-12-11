@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanad · Arabic and English document Q&amp;A</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Sanad <span class="ar" lang="ar">سَنَد</span></h1>
+      <p class="sub">Ask questions about your Arabic and English documents. Every answer shows where it came from.</p>
+    </div>
+    <span id="mode" class="badge" title="Answer mode">…</span>
+  </header>
+
+  <main class="layout">
+    <section class="ask card">
+      <form id="ask-form" autocomplete="off">
+        <label for="question" class="sr">Question</label>
+        <textarea id="question" name="question" dir="auto" rows="2" maxlength="1000"
+          placeholder="Ask in Arabic or English… اكتب سؤالك بالعربية أو الإنجليزية"></textarea>
+        <button id="ask-btn" type="submit">Ask</button>
+      </form>
+      <div id="examples" class="examples" aria-label="Example questions"></div>
+
+      <div id="answer" class="answer" hidden aria-live="polite">
+        <div id="answer-text" class="answer-text" dir="auto"></div>
+        <ol id="citations" class="citations"></ol>
+        <details id="passages-box">
+          <summary>Passages searched (<span id="passage-count">0</span>)</summary>
+          <ol id="passages" class="passages"></ol>
+        </details>
+        <p id="timing" class="muted"></p>
+      </div>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <aside class="docs card">
+      <h2>Documents</h2>
+      <form id="upload-form">
+        <label class="file">
+          <input id="file" type="file" name="file" accept=".txt,.md,.pdf,.html,.htm">
+          <span>Choose a .txt, .md, .pdf or .html file</span>
+        </label>
+        <button id="upload-btn" type="submit">Upload</button>
+      </form>
+      <p id="upload-msg" class="muted" aria-live="polite"></p>
+      <ul id="doc-list" class="doc-list"></ul>
+    </aside>
+  </main>
+
+  <dialog id="source">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <h3 id="source-title" dir="auto"></h3>
+    <div id="source-text" class="source-text" dir="auto"></div>
+  </dialog>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
